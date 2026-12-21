@@ -10,7 +10,7 @@ I work with AI on animation, code and sound. I also explore how a small script c
 
 | [The Fourth Note](https://pawtelstudio.github.io/the-fourth-note/) | [CueToMove 3D](https://pawtelstudio.github.io/cue-to-move-3d/) |
 | --- | --- |
-| <a href="https://pawtelstudio.github.io/the-fourth-note/"><img width="420" src="https://pawtelstudio.github.io/the-fourth-note/The-Fourth-Note-v05.jpg" alt="An amber calf sings to a blue whale across four glowing pearls"></a> | <a href="https://pawtelstudio.github.io/cue-to-move-3d/"><img width="420" src="https://raw.githubusercontent.com/pawtelstudio/cue-to-move-3d/main/media/mica.gif" alt="Mica reaches for a mug in a Blender animation"></a> |
+| <a href="https://pawtelstudio.github.io/the-fourth-note/"><img width="560" src="https://pawtelstudio.github.io/the-fourth-note/The-Fourth-Note-v05.jpg" alt="An amber calf sings to a blue whale across four glowing pearls"></a> | [![Mica reaches for a mug in a Blender animation](https://raw.githubusercontent.com/pawtelstudio/cue-to-move-3d/main/media/mica.gif)](https://pawtelstudio.github.io/cue-to-move-3d/) |
 | Watch a 56-second film, then play the whale’s call. [Film and score](https://pawtelstudio.github.io/the-fourth-note/) | See where a grip slips and compare two takes. [Watch the demos](https://pawtelstudio.github.io/cue-to-move-3d/) · [Get the skill](https://github.com/pawtelstudio/cue-to-move-3d#install) |
 
 ### Catalog Intake Triage
