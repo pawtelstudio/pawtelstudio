@@ -33,6 +33,6 @@ Compare a local MP4 or MOV across four platforms, or use the two synthetic expor
 
 ### Get in touch
 
-Curious about the film, testing a scene or checking a video export? [Message me on LinkedIn](https://www.linkedin.com/in/pawtel/).
+Curious about the film, testing a scene or checking a video export? [Message me on LinkedIn](https://www.linkedin.com/in/pawtel/). Tried a public demo? [Share feedback on GitHub](https://github.com/pawtelstudio/pawtelstudio/issues/1).
 
 [All projects](https://pawtelstudio.github.io/pawtelstudio/) · Agnieszka Pawtel · Pawtel Studio
