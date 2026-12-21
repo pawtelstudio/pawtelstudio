@@ -1,10 +1,10 @@
-[Watch the film · 56s](https://pawtelstudio.github.io/the-fourth-note/) &nbsp; · &nbsp; [Compare the grip](https://pawtelstudio.github.io/cue-to-move-3d/#compare)
+[Watch the film · 56s](https://pawtelstudio.github.io/the-fourth-note/) &nbsp; · &nbsp; [Compare the grip](https://pawtelstudio.github.io/cue-to-move-3d/#compare) &nbsp; · &nbsp; [Check a video export](https://pawtelstudio.github.io/video-export-check/)
 
 [![Pawtel Studio - a sequence of dots traces the arc of a bouncing ball](studio.svg)](https://pawtelstudio.github.io/pawtelstudio/)
 
 ## I’m Agnieszka Pawtel
 
-I wanted the pause after three notes to be visible even with the sound off. In *The Fourth Note*, a fourth point of light completes the shape. In a separate animation project, I measure the moment a hand loses contact with a mug. I work with AI on animation, sound and code.
+I wanted the pause after three notes to be visible even with the sound off. In *The Fourth Note*, a fourth point of light completes the shape. In a separate animation project, I measure the moment a hand loses contact with a mug. I work with AI on animation, sound and code, including practical tools for creative quality checks.
 
 | [The Fourth Note](https://pawtelstudio.github.io/the-fourth-note/) | [CueToMove 3D](https://pawtelstudio.github.io/cue-to-move-3d/) |
 | --- | --- |
@@ -13,12 +13,16 @@ I wanted the pause after three notes to be visible even with the sound off. In *
 
 [CueToMove 3D v04.1.1](https://github.com/pawtelstudio/cue-to-move-3d/releases/tag/v04.1.1) · [Test 97 frames without Blender](https://pawtelstudio.github.io/cue-to-move-3d/#test)
 
+### Video Export Check
+
+[Try the browser demo](https://pawtelstudio.github.io/video-export-check/) to compare a local MP4 or MOV across four platforms, or use the two synthetic exports in the A/B demo. The video stays on your device. [Project and scope](https://github.com/pawtelstudio/video-export-check).
+
 ### Catalog Intake Triage
 
 [Explore the review queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html) for 20 fictional design submissions. Try filtering for urgent work and see why a deadline alone can’t decide what’s ready.
 
 ### Get in touch
 
-Curious about the film or testing a scene of your own? [Message me on LinkedIn](https://www.linkedin.com/in/pawtel/).
+Curious about the film, testing a scene or checking a video export? [Message me on LinkedIn](https://www.linkedin.com/in/pawtel/).
 
 [All projects](https://pawtelstudio.github.io/pawtelstudio/) · Agnieszka Pawtel · Pawtel Studio
