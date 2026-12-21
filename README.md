@@ -31,7 +31,7 @@ Compare a local MP4 or MOV across four platforms, or use the two synthetic expor
 
 **Operations · Interactive prototype**
 
-A design submission review queue shows which packs need attention, what blocks them and who should act next. In the 20 fictional records, four are urgent but only one is ready for human catalog review. [Explore the interactive queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html). The fixed snapshot supports human review; it neither accepts uploads nor publishes submissions.
+A design submission review queue shows which packs need attention, what blocks them and who should act next. In the 20 fictional records, four are urgent but only one is ready for human catalog review. [Explore the interactive queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html) · [Try a decision scenario](https://pawtelstudio.github.io/pawtelstudio/catalog.html#practice). Change fictional rights and QA evidence to see the status, team and remaining blockers change while urgency stays fixed. The demo neither accepts uploads nor publishes submissions.
 
 ### Get in touch
 
