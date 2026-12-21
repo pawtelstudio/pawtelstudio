@@ -25,7 +25,9 @@ I wanted the pause after three notes to be visible even with the sound off. In *
 
 Compare a local MP4 or MOV across four platforms, or use the two synthetic exports in the A/B demo. The video stays on your device. [Try the live demo](https://pawtelstudio.github.io/video-export-check/) · [Project, validation and scope](https://github.com/pawtelstudio/video-export-check).
 
-### Operations prototype · Catalog Intake Triage
+### Catalog Intake Triage
+
+**Operations · Interactive prototype**
 
 [Explore the review queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html) for 20 fictional design submissions. Try filtering for urgent work and see why a deadline alone can’t decide what’s ready. The rules support human review; the prototype does not publish submissions.
 
