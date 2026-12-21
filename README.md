@@ -4,9 +4,11 @@
 
 ## I’m Agnieszka Pawtel
 
-I design AI-assisted creative workflows: animated shorts, Blender agent skills and tools for video quality checks. I set the creative direction and define what a result needs to achieve, working with AI on animation, sound and code.
+I design AI-assisted creative workflows: animated shorts, Blender agent skills and tools for video quality checks and operational review queues. I set the creative direction and define what a result needs to achieve, working with AI on animation, sound and code.
 
 I wanted the pause after three notes to be visible even with the sound off. In *The Fourth Note*, a fourth point of light completes the shape. In CueToMove 3D, I measure the moment a hand loses contact with a mug.
+
+[Read the project case studies](CASE-STUDIES.md) - problem, approach, measured evidence and scope.
 
 ### Featured projects
 
@@ -29,7 +31,7 @@ Compare a local MP4 or MOV across four platforms, or use the two synthetic expor
 
 **Operations · Interactive prototype**
 
-[Explore the review queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html) for 20 fictional design submissions. Try filtering for urgent work and see why a deadline alone can’t decide what’s ready. The rules support human review; the prototype does not publish submissions.
+A design submission review queue shows which packs need attention, what blocks them and who should act next. In the 20 fictional records, four are urgent but only one is ready for human catalog review. [Explore the interactive queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html). The fixed snapshot supports human review; it neither accepts uploads nor publishes submissions.
 
 ### Get in touch
 
