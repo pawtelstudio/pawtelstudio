@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Catalog Intake Triage · Pawtel Studio</title><link rel="canonical" href="https://pawtelstudio.github.io/pawtelstudio/catalog.html"><meta name="description" content="Filter 20 fictional design submissions. Find the overdue pack and see which one is ready for human review."><meta property="og:title" content="Catalog Intake Triage · Pawtel Studio"><meta property="og:url" content="https://pawtelstudio.github.io/pawtelstudio/catalog.html"><meta property="og:description" content="Filter 20 fictional design submissions. Find the overdue pack and see which one is ready for human review."><meta property="og:image" content="https://pawtelstudio.github.io/pawtelstudio/catalog-card.png"><meta property="og:image:alt" content="Catalog Intake Triage. 20 fictional submissions, 4 urgent, 1 overdue."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://pawtelstudio.github.io/pawtelstudio/catalog-card.png"><meta name="twitter:image:alt" content="Catalog Intake Triage. 20 fictional submissions, 4 urgent, 1 overdue."><meta property="og:type" content="website"><style>
+<title>Catalog Intake Triage · Pawtel Studio</title><link rel="canonical" href="https://pawtelstudio.github.io/pawtelstudio/catalog.html"><meta name="description" content="Review 20 fictional design submissions and try an interactive decision scenario. See how rights and QA evidence change routing, not urgency."><meta property="og:title" content="Catalog Intake Triage · Pawtel Studio"><meta property="og:url" content="https://pawtelstudio.github.io/pawtelstudio/catalog.html"><meta property="og:description" content="Review 20 fictional design submissions and try an interactive decision scenario. See how rights and QA evidence change routing, not urgency."><meta property="og:image" content="https://pawtelstudio.github.io/pawtelstudio/catalog-card.png"><meta property="og:image:alt" content="Catalog Intake Triage. 20 fictional submissions, 4 urgent, 1 overdue."><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://pawtelstudio.github.io/pawtelstudio/catalog-card.png"><meta name="twitter:image:alt" content="Catalog Intake Triage. 20 fictional submissions, 4 urgent, 1 overdue."><meta property="og:type" content="website"><style>
 *{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#14202b;font:15px/1.5 system-ui,sans-serif}
 main{max-width:1450px;margin:auto;padding:32px}h1{font-size:34px;margin:6px 0}.eyebrow{color:#087f8c;font-weight:700;letter-spacing:.08em}
 .notice{border-left:4px solid #087f8c;padding:12px 16px;background:#e8f5f3;margin:20px 0}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -12,19 +12,67 @@ button{cursor:pointer;align-self:end}table{border-collapse:collapse;width:100%;m
 body{background:#fbf6f0;color:#1f2a44;font-family:Nunito,system-ui,sans-serif}.eyebrow{color:#006960}a{color:#1f2a44;font-weight:700;text-underline-offset:4px}nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:8px 0 24px}.notice{background:#def5f0}progress{accent-color:#05786e}#reset{color:white;background:#1f2a44}.table-wrap{overflow:auto}#visible{font-weight:bold}.card b{color:#1f2a44}.panel h2{margin-top:0}details{max-width:85ch;padding:12px 0}summary{cursor:pointer;font-weight:700}.panel{padding:18px}a:focus-visible,summary:focus-visible{outline:2px solid #ee7d21}@media(max-width:720px){.barline{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) max-content;gap:7px}.barline b{white-space:nowrap;min-width:48px;text-align:right;font-variant-numeric:tabular-nums}.card{padding:12px}.panel{padding:14px}.filters>*{max-width:100%}input,select{min-width:0;width:100%}table,tbody,td{display:block;min-width:0}thead{position:absolute;overflow:hidden;width:1px;height:1px}tr:not([hidden]){display:block;padding:10px 0;border-top:3px solid #1f2a44}td{padding:8px 0;font-size:14px;overflow-wrap:anywhere}td:before{display:block;font-weight:700;color:#00665e;content:attr(data-col)}}
 #urgent{background:#00665e;border:1px solid #00665e;color:white;font-weight:700;min-height:44px;padding:10px 18px}#urgent:hover{background:#1f2a44}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d95f0a;outline-offset:3px}
 #visible{scroll-margin:20px}#decision{background:#f1f8f6;padding:14px 18px;border-left:4px solid #00665e;max-width:76ch}#decision p{margin:2px 0 7px}#decision a{display:inline-block;margin:3px 14px 2px 0}.late{display:block;color:#9c3214;font-weight:800}tr:target{outline:2px solid #087f8c;outline-offset:-3px}tr{scroll-margin:16px}#decision[hidden],#empty[hidden],tbody tr[hidden]{display:none!important}#empty{padding:12px 14px;background:#f1f8f6;border-left:4px solid #00665e}.table-wrap:focus-visible{outline:2px solid #00665e;outline-offset:3px}.filters input,.filters select,.filters button{min-height:44px}
-@media(max-width:720px){.filters{gap:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.filters>*{min-width:0}.filters input,.filters select{font-size:16px}.card{min-width:0;overflow-wrap:anywhere}#urgent{width:100%}.table-wrap{overflow:visible}.panel{min-width:0}progress{min-width:0}} </style></head><body><main><nav><a href="./">← Pawtel Studio</a><a href="https://www.linkedin.com/in/pawtel/">Contact on LinkedIn</a></nav><div class="eyebrow">OPERATIONS / SYNTHETIC PORTFOLIO DEMO</div>
+@media(max-width:720px){.filters{gap:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.filters>*{min-width:0}.filters input,.filters select{font-size:16px}.card{min-width:0;overflow-wrap:anywhere}#urgent{width:100%}.table-wrap{overflow:visible}.panel{min-width:0}progress{min-width:0}} 
+.demo-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}.demo-actions a{display:inline-flex;align-items:center;min-height:44px}
+#practice{scroll-margin:20px}#practice:focus-visible{outline:2px solid #00665e;outline-offset:3px}
+#practice h2{margin-bottom:6px}#practice .case-intro{margin:0 0 16px;max-width:84ch}
+.practice-meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:0 0 16px;padding:12px 14px;background:#fbf6f0;border:1px solid #e8dfd6;border-radius:8px}
+.practice-meta strong{font-size:15px}.practice-meta .late{display:inline;font-size:14px}
+.practice-grid{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.3fr);gap:18px;align-items:start}
+#practice-inputs{border:1px solid #dfe5ec;border-radius:10px;padding:16px;margin:0;min-width:0}#practice-inputs legend{font-weight:700;padding:0 6px}
+#practice-inputs label{margin:6px 0 16px;font-weight:700}#practice-inputs select{min-height:44px;width:100%;font-weight:400;background:#fff;color:#1f2a44}
+#practice-inputs button{min-height:44px;color:#1f2a44;background:#fff;font-weight:700}#practice-inputs button:hover{background:#edf1f7}
+.practice-result{padding:16px;border:1px solid #e5d6c5;border-left:4px solid #9a5c24;background:#fdf8f1;border-radius:10px;overflow-wrap:anywhere;min-width:0}
+.practice-result[data-status="ready_for_catalog"]{background:#f1f8f6;border-color:#b9d8d1;border-left-color:#00665e}
+.practice-result[data-status="rights_review"]{background:#fff4f0;border-color:#f1c7bb;border-left-color:#9c3214}
+.practice-result h3{margin:0 0 12px;font-size:20px}.practice-result dl{margin:0}.practice-result dt{font-weight:700;margin:10px 0 3px}.practice-result dd{margin:0}
+.practice-result h4{margin:16px 0 4px;font-size:15px}.practice-result ul{padding-left:22px;margin:4px 0 0}.practice-result li+li{margin-top:8px}.practice-result p{margin:4px 0 0}
+#practice-no-blockers[hidden],#practice-blockers[hidden],#practice-error[hidden]{display:none!important}.practice-foot{color:#475569;font-size:14px;margin:14px 0 0;max-width:90ch}.practice-error{color:#9c3214;font-weight:700}
+@media(max-width:720px){.practice-grid{grid-template-columns:minmax(0,1fr);gap:14px}#practice-inputs,.practice-result{padding:14px}#practice-inputs select{font-size:16px}.practice-meta{padding:10px}.practice-result h3{font-size:18px}}
+</style></head><body><main><nav><a href="./">← Pawtel Studio</a><a href="https://www.linkedin.com/in/pawtel/">Contact on LinkedIn</a></nav><div class="eyebrow">OPERATIONS / SYNTHETIC PORTFOLIO DEMO</div>
 <h1>Catalog Intake Triage</h1><p><strong>A design submission review queue.</strong> See which design packs need attention, what is blocking them and which team should act next. Four of the 20 fictional records are urgent. Can you identify the overdue pack and the one ready for human review?</p>
-<button type="button" id="urgent" aria-controls="priority visible decision">Show the 4 urgent submissions (P1)</button>
+<div class="demo-actions"><button type="button" id="urgent" aria-controls="priority visible decision">Show the 4 urgent submissions (P1)</button><a href="#practice">Try a decision scenario</a></div>
 <p>Queue as of <strong><time id="snapshot" datetime="2026-12-04T12:00:00Z">4 December 2026, 12:00 UTC</time></strong> · Rule version 1.1</p>
-<div class="notice">All 20 submissions are fictional. This is a fixed demonstration snapshot, not a live marketplace or an upload tool. Priority reflects deadline pressure; a person still has to review each pack before publication.</div>
-<details><summary>How the queue was built</summary><p>I set the portfolio brief, privacy limits and verification requirements. An AI assistant proposed the sample rules and created the synthetic data, Python code, tests and documentation. The script sorts the CSV using fixed rules. No AI model makes live decisions here.</p><p>P1 includes overdue submissions and those due within four hours. P2 covers the rest of the next 24 hours. P3 covers later deadlines. Inconsistent dates stay unassessed. The checks cover metadata only. This prototype does not inspect artwork, clear rights or publish anything.</p></details><section class="cards" aria-label="Summary"><div class="card"><b>20</b><span>Input records</span></div><div class="card"><b>11</b><span>Records needing data review</span></div><div class="card"><b>3</b><span>Ready for human catalog check</span></div><div class="card"><b>1</b><span>Urgent and ready for catalog</span></div></section>
+<div class="notice">All 20 submissions are fictional. The queue is a fixed snapshot; the practice case below lets you experiment separately. This is not a live marketplace or an upload tool. A person still has to review each pack before publication.</div>
+<details><summary>How the queue was built</summary><p>I set the portfolio brief, privacy limits and verification requirements. An AI assistant proposed the sample rules and created the synthetic data, Python code, tests and documentation. The script sorts the CSV using fixed rules. The browser practice case selects one of 12 synthetic results generated using those same rules. No AI model makes live decisions here.</p><p>P1 includes overdue submissions and those due within four hours. P2 covers the rest of the next 24 hours. P3 covers later deadlines. Inconsistent dates stay unassessed. The checks cover metadata only. This prototype does not inspect artwork, clear rights or publish anything.</p></details><section class="cards" aria-label="Summary"><div class="card"><b>20</b><span>Input records</span></div><div class="card"><b>11</b><span>Records needing data review</span></div><div class="card"><b>3</b><span>Ready for human catalog check</span></div><div class="card"><b>1</b><span>Urgent and ready for catalog</span></div></section>
 <section class="panel"><h2>Workflow distribution</h2><p>Each bar counts records, including duplicates. Counts do not measure quality scores or completed work.</p><div class="barline"><span>data review</span><progress aria-label="Records routed to data review" max="20" value="11"></progress><b>11 / 20</b></div><div class="barline"><span>rights review</span><progress aria-label="Records routed to rights review" max="20" value="1"></progress><b>1 / 20</b></div><div class="barline"><span>awaiting creator</span><progress aria-label="Records routed to awaiting creator" max="20" value="2"></progress><b>2 / 20</b></div><div class="barline"><span>qa rework</span><progress aria-label="Records routed to qa rework" max="20" value="1"></progress><b>1 / 20</b></div><div class="barline"><span>qa review</span><progress aria-label="Records routed to qa review" max="20" value="2"></progress><b>2 / 20</b></div><div class="barline"><span>ready for catalog</span><progress aria-label="Records routed to ready for catalog" max="20" value="3"></progress><b>3 / 20</b></div></section>
+
+<section class="panel" id="practice" tabindex="-1" aria-labelledby="practice-title">
+<h2 id="practice-title">Practice case: an overdue submission</h2>
+<p class="case-intro">The fictional pack Quiet geometry is overdue and waiting for a rights declaration. Try changing the submitted evidence and see which team should act next. The original queue and its counts will not change.</p>
+<div class="practice-meta"><strong>SUB-003 · Quiet geometry</strong><span>8 assets · 2 samples</span><strong class="late" id="practice-priority">P1 · 2 hours overdue at snapshot</strong></div>
+<div class="practice-grid">
+<fieldset id="practice-inputs" disabled>
+<legend>Change submitted evidence</legend>
+<label for="practice-rights">Rights declaration
+<select id="practice-rights">
+<option value="pending" selected>Pending</option><option value="declared">Declared</option><option value="disputed">Disputed</option>
+</select></label>
+<label for="practice-qa">Quality assessment (QA)
+<select id="practice-qa">
+<option value="pass" selected>Pass supplied</option><option value="fail">Fail supplied</option><option value="not_reviewed">Not reviewed</option><option value="needs_review">Needs review</option>
+</select></label>
+<button id="practice-reset" type="button">Reset scenario</button>
+<p class="practice-foot">Try setting rights to Declared, then set QA to Fail. Try Disputed and Fail together to see both blockers.</p>
+</fieldset>
+<div class="practice-result" id="practice-result" data-status="awaiting_creator" role="status" aria-live="polite" aria-atomic="true">
+<h3 id="practice-status">Awaiting creator</h3>
+<dl><dt>Proposed team</dt><dd id="practice-team">Creator Support</dd><dt>Next human action</dt><dd id="practice-action">Ask Creator Support to obtain rights declaration.</dd></dl>
+<h4>All known blockers</h4>
+<ul id="practice-blockers"><li data-code="rights_declaration_pending">Rights declaration is pending. <strong>Creator Support:</strong> Obtain the rights declaration.</li></ul>
+<p id="practice-no-blockers" hidden>No detected intake blockers. Final human review is still required; no publication is authorized.</p>
+<p id="practice-error" class="practice-error" hidden>Result unavailable. Reset the practice case and try again.</p>
+</div>
+</div>
+<p class="practice-foot">These simulated statuses are supplied metadata, not verified legal rights or inspection results. The 12 possible combinations were generated from the same rules as the fictional queue; the browser selects the matching result. No input is uploaded or saved. Priority remains based on the unchanged snapshot and deadline.</p>
+<noscript><p class="practice-error">Enable JavaScript to change this simulated record.</p></noscript>
+</section>
 <section class="panel"><h2>Review queue</h2><p>Sorted by urgency, then receipt time, then input record number. Missing or contradictory timestamps remain unassessed. Filters affect only the table.</p><p>The state identifies the primary routing step. All known blockers, their teams and next steps remain visible. Counts marked Unknown must be corrected, not assumed to be zero.</p>
 <div class="filters"><label>Status<select id="status"><option value="">All</option><option value="data_review">data review</option><option value="rights_review">rights review</option><option value="awaiting_creator">awaiting creator</option><option value="qa_rework">qa rework</option><option value="qa_review">qa review</option><option value="ready_for_catalog">ready for catalog</option></select></label><label>Priority<select id="priority"><option value="">All</option><option value="P1">P1</option><option value="P2">P2</option><option value="P3">P3</option><option value="UNASSESSED">UNASSESSED</option></select></label>
 <label>Search queue<input id="search" type="search" placeholder="ID, title or team"></label><button id="reset">Reset filters</button></div>
 <p id="visible" aria-live="polite" tabindex="-1"></p><p id="empty" hidden>No records match these filters. Reset filters or try a different search.</p>
 <div id="decision" hidden><p><strong>1 overdue · 1 ready for catalog review</strong></p><p><a href="#SUB-003">SUB-003 · Quiet geometry</a><strong class="late">2 hours overdue</strong>Creator Support needs the creator’s rights declaration before the pack can move forward.</p>
-<a href="#SUB-015">SUB-015 · Ready for human catalog review</a><a href="#priority">Change filters</a></div><div class="table-wrap" role="region" aria-label="Design submission review queue" tabindex="0"><table><thead><tr><th scope="col">Record / ID</th><th scope="col">Title</th><th scope="col">Assets / samples</th><th scope="col">Priority</th><th scope="col">Primary state</th><th scope="col">Target (input)</th><th scope="col">Primary team</th><th scope="col">All blockers / evidence</th><th scope="col">Primary next action</th></tr></thead><tbody><tr data-status="qa_review" data-priority="P1"><td data-col="Record / ID">2 · SUB-002</td><td data-col="Title">Signal icons</td><td data-col="Assets / samples">Assets: 8
+<a href="#SUB-015">SUB-015 · Ready for human catalog review</a><a href="#practice">Practice changing SUB-003</a><a href="#priority">Change filters</a></div><div class="table-wrap" role="region" aria-label="Design submission review queue" tabindex="0"><table><thead><tr><th scope="col">Record / ID</th><th scope="col">Title</th><th scope="col">Assets / samples</th><th scope="col">Priority</th><th scope="col">Primary state</th><th scope="col">Target (input)</th><th scope="col">Primary team</th><th scope="col">All blockers / evidence</th><th scope="col">Primary next action</th></tr></thead><tbody><tr data-status="qa_review" data-priority="P1"><td data-col="Record / ID">2 · SUB-002</td><td data-col="Title">Signal icons</td><td data-col="Assets / samples">Assets: 8
 Samples: 2</td><td data-col="Priority">P1</td><td data-col="Primary state">qa review</td><td data-col="Target (input)">2026-12-04T15:00:00Z</td><td data-col="Primary team">Quality Review</td><td data-col="All blockers / evidence">The supplied QA status still requires human assessment.
 - QA has not been reviewed. Team: Quality Review. Next: Inspect the submitted samples when available.</td><td data-col="Primary next action">Ask Quality Review to inspect the submitted samples.</td></tr><tr id="SUB-003" tabindex="-1" data-status="awaiting_creator" data-priority="P1"><td data-col="Record / ID">3 · SUB-003</td><td data-col="Title">Quiet geometry</td><td data-col="Assets / samples">Assets: 8
 Samples: 2</td><td data-col="Priority">P1</td><td data-col="Primary state">awaiting creator</td><td data-col="Target (input)">2026-12-04T10:00:00Z</td><td data-col="Primary team">Creator Support</td><td data-col="All blockers / evidence">Waiting for rights declaration.
@@ -68,7 +116,8 @@ Samples: 2</td><td data-col="Priority">UNASSESSED</td><td data-col="Primary stat
 Samples: 2</td><td data-col="Priority">UNASSESSED</td><td data-col="Primary state">data review</td><td data-col="Target (input)">2026-12-05T18:00:00Z</td><td data-col="Primary team">Intake Operations</td><td data-col="All blockers / evidence">Metadata needs correction; no readiness decision can be made.
 - Receipt occurs after the selected snapshot Team: Intake Operations. Next: Resolve this data issue, then rerun the snapshot.</td><td data-col="Primary next action">Resolve the listed data issues, then rerun the snapshot.</td></tr></tbody></table></div></section>
 <footer><span>Agnieszka Pawtel / Pawtel Studio</span><a href="./">All projects</a></footer>
-</main><script>
+</main><script type="application/json" id="practice-outcomes">{"pending|pass":{"status":"awaiting_creator","priority":"P1","overdue":true,"team":"Creator Support","action":"Ask Creator Support to obtain rights declaration.","blockers":[{"code":"rights_declaration_pending","detail":"Rights declaration is pending.","team":"Creator Support","action":"Obtain the rights declaration."}]},"pending|fail":{"status":"awaiting_creator","priority":"P1","overdue":true,"team":"Creator Support","action":"Ask Creator Support to obtain rights declaration.","blockers":[{"code":"rights_declaration_pending","detail":"Rights declaration is pending.","team":"Creator Support","action":"Obtain the rights declaration."},{"code":"qa_failed","detail":"The supplied QA result is fail.","team":"Quality Review","action":"Specify corrections and arrange a new quality check."}]},"pending|not_reviewed":{"status":"awaiting_creator","priority":"P1","overdue":true,"team":"Creator Support","action":"Ask Creator Support to obtain rights declaration.","blockers":[{"code":"rights_declaration_pending","detail":"Rights declaration is pending.","team":"Creator Support","action":"Obtain the rights declaration."},{"code":"qa_not_reviewed","detail":"QA has not been reviewed.","team":"Quality Review","action":"Inspect the submitted samples when available."}]},"pending|needs_review":{"status":"awaiting_creator","priority":"P1","overdue":true,"team":"Creator Support","action":"Ask Creator Support to obtain rights declaration.","blockers":[{"code":"rights_declaration_pending","detail":"Rights declaration is pending.","team":"Creator Support","action":"Obtain the rights declaration."},{"code":"qa_needs_review","detail":"The supplied QA status requires review.","team":"Quality Review","action":"Complete the required quality review."}]},"declared|pass":{"status":"ready_for_catalog","priority":"P1","overdue":true,"team":"Catalog Operations","action":"Perform the final human catalog check; do not auto-publish.","blockers":[]},"declared|fail":{"status":"qa_rework","priority":"P1","overdue":true,"team":"Quality Review","action":"Ask Quality Review to specify corrections and arrange a new check.","blockers":[{"code":"qa_failed","detail":"The supplied QA result is fail.","team":"Quality Review","action":"Specify corrections and arrange a new quality check."}]},"declared|not_reviewed":{"status":"qa_review","priority":"P1","overdue":true,"team":"Quality Review","action":"Ask Quality Review to inspect the submitted samples.","blockers":[{"code":"qa_not_reviewed","detail":"QA has not been reviewed.","team":"Quality Review","action":"Inspect the submitted samples when available."}]},"declared|needs_review":{"status":"qa_review","priority":"P1","overdue":true,"team":"Quality Review","action":"Ask Quality Review to inspect the submitted samples.","blockers":[{"code":"qa_needs_review","detail":"The supplied QA status requires review.","team":"Quality Review","action":"Complete the required quality review."}]},"disputed|pass":{"status":"rights_review","priority":"P1","overdue":true,"team":"Rights Review","action":"Keep on hold and ask Rights Review to assess the dispute.","blockers":[{"code":"rights_disputed","detail":"A rights dispute is recorded.","team":"Rights Review","action":"Keep on hold and assess the dispute."}]},"disputed|fail":{"status":"rights_review","priority":"P1","overdue":true,"team":"Rights Review","action":"Keep on hold and ask Rights Review to assess the dispute.","blockers":[{"code":"rights_disputed","detail":"A rights dispute is recorded.","team":"Rights Review","action":"Keep on hold and assess the dispute."},{"code":"qa_failed","detail":"The supplied QA result is fail.","team":"Quality Review","action":"Specify corrections and arrange a new quality check."}]},"disputed|not_reviewed":{"status":"rights_review","priority":"P1","overdue":true,"team":"Rights Review","action":"Keep on hold and ask Rights Review to assess the dispute.","blockers":[{"code":"rights_disputed","detail":"A rights dispute is recorded.","team":"Rights Review","action":"Keep on hold and assess the dispute."},{"code":"qa_not_reviewed","detail":"QA has not been reviewed.","team":"Quality Review","action":"Inspect the submitted samples when available."}]},"disputed|needs_review":{"status":"rights_review","priority":"P1","overdue":true,"team":"Rights Review","action":"Keep on hold and ask Rights Review to assess the dispute.","blockers":[{"code":"rights_disputed","detail":"A rights dispute is recorded.","team":"Rights Review","action":"Keep on hold and assess the dispute."},{"code":"qa_needs_review","detail":"The supplied QA status requires review.","team":"Quality Review","action":"Complete the required quality review."}]}}</script>
+<script>
 const statusFilter=document.getElementById('status'), priorityFilter=document.getElementById('priority'), search=document.getElementById('search');
 const visible=document.getElementById('visible'), decision=document.getElementById('decision');
 const clock=Date.parse(document.getElementById('snapshot').dateTime);
@@ -86,4 +135,51 @@ document.getElementById('urgent').addEventListener('click',()=>{
 });
 [statusFilter,priorityFilter,search].forEach(el=>el.addEventListener('input',update));
 document.getElementById('reset').addEventListener('click',()=>{statusFilter.value='';priorityFilter.value='';search.value='';update();});update();
+
+/* Practice case: only the 12 precomputed fictional outcomes, not the full intake engine. */
+(function(){
+  const outcomes=JSON.parse(document.getElementById('practice-outcomes').textContent);
+  const controls=document.getElementById('practice-inputs');
+  const rights=document.getElementById('practice-rights');
+  const qa=document.getElementById('practice-qa');
+  const result=document.getElementById('practice-result');
+  const list=document.getElementById('practice-blockers');
+  const none=document.getElementById('practice-no-blockers');
+  const error=document.getElementById('practice-error');
+  const labels={awaiting_creator:'Awaiting creator',rights_review:'Rights review required',qa_rework:'QA rework required',qa_review:'QA review required',ready_for_catalog:'Ready for human catalog check'};
+  function render(){
+    const outcome=outcomes[rights.value+'|'+qa.value];
+    if(!outcome || !Object.hasOwn(labels,outcome.status)){
+      result.dataset.status='unavailable';
+      document.getElementById('practice-status').textContent='Result unavailable';
+      document.getElementById('practice-team').textContent='None assigned';
+      document.getElementById('practice-action').textContent='Reset the practice case.';
+      list.replaceChildren();list.hidden=true;none.hidden=true;error.hidden=false;
+      return;
+    }
+    error.hidden=true;
+    result.dataset.status=outcome.status;
+    document.getElementById('practice-status').textContent=labels[outcome.status];
+    document.getElementById('practice-team').textContent=outcome.team;
+    document.getElementById('practice-action').textContent=outcome.action;
+    document.getElementById('practice-priority').textContent=outcome.priority+' · '+hours+' hours overdue at snapshot';
+    list.replaceChildren();
+    for(const blocker of outcome.blockers){
+      const item=document.createElement('li');
+      item.dataset.code=blocker.code;
+      item.append(document.createTextNode(blocker.detail+' '));
+      const team=document.createElement('strong');
+      team.textContent=blocker.team+':';
+      item.append(team,document.createTextNode(' '+blocker.action));
+      list.append(item);
+    }
+    list.hidden=outcome.blockers.length===0;
+    none.hidden=outcome.blockers.length!==0;
+  }
+  for(const field of [rights,qa]) field.addEventListener('change',render);
+  document.getElementById('practice-reset').addEventListener('click',()=>{
+    rights.value='pending';qa.value='pass';render();
+  });
+  render();controls.disabled=false;
+})();
 </script></body></html>
