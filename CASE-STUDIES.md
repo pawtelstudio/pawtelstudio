@@ -2,6 +2,16 @@
 
 Independent portfolio work by **Agnieszka Pawtel**. These are public showcases and prototypes, not client engagements or claimed commercial outcomes. I define the problem, creative or product direction, constraints and acceptance criteria; the project notes identify the AI contribution and the limits of each result.
 
+## Ten Worlds Within — hide the next place inside the picture
+
+**Problem.** Let someone travel through ten illustrated places by looking closely, without a menu or a visible cut between scenes.
+
+**Approach and contribution.** I led the concept and art direction, chose the transitions and reviewed the result. AI tools assisted with the illustrations; OpenAI Codex assisted with the renderer, spatial viewer, passport and verification. Each picture contains a small, precisely aligned part of the next scene, so zooming into the right detail leads there.
+
+**Evidence.** A browser atlas with ten passport stamps, a guided route and two one-minute films. A stamp is recorded only after a successful forward crossing into the next scene, and repeating a crossing does not add a duplicate. The site needs no account and includes no analytics. These are implementation facts, not measured visitor engagement.
+
+**Try it:** [Explore the atlas](https://pawtelstudio.github.io/ten-worlds-within/#explore) · [Follow the guided route](https://pawtelstudio.github.io/ten-worlds-within/guided/#explore) · [Project notes](https://github.com/pawtelstudio/ten-worlds-within)
+
 ## The Fourth Note — make a musical pause visible
 
 **Problem.** A short film needs to communicate a call and reply, including the pause, even to someone watching without sound.

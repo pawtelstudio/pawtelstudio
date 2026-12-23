@@ -1,4 +1,4 @@
-[Watch the film · 56s](https://pawtelstudio.github.io/the-fourth-note/) &nbsp; · &nbsp; [Compare the grip](https://pawtelstudio.github.io/cue-to-move-3d/#compare) &nbsp; · &nbsp; [Check a video export](https://pawtelstudio.github.io/video-export-check/)
+[Explore the atlas](https://pawtelstudio.github.io/ten-worlds-within/#explore) &nbsp; · &nbsp; [Watch the film · 56s](https://pawtelstudio.github.io/the-fourth-note/) &nbsp; · &nbsp; [Compare the grip](https://pawtelstudio.github.io/cue-to-move-3d/#compare) &nbsp; · &nbsp; [Check a video export](https://pawtelstudio.github.io/video-export-check/)
 
 [![Pawtel Studio - a sequence of dots traces the arc of a bouncing ball](studio.svg)](https://pawtelstudio.github.io/pawtelstudio/)
 
@@ -11,6 +11,16 @@ I wanted the pause after three notes to be visible even with the sound off. In *
 [Read the project case studies](CASE-STUDIES.md) - problem, approach, measured evidence and scope.
 
 ### Featured projects
+
+#### [Ten Worlds Within](https://pawtelstudio.github.io/ten-worlds-within/)
+
+**Interactive journey · Travel**
+
+<a href="https://pawtelstudio.github.io/ten-worlds-within/"><img width="720" src="https://pawtelstudio.github.io/ten-worlds-within/assets/cover.jpg" alt="Ten Worlds Within: an arch on the Italian coast beside an open travel passport"></a>
+
+Find a tiny arch on a map of Italy and zoom in. It opens onto a street, and a painting in a shop window holds a lake. Collect a passport stamp in each of the ten worlds. [Explore the atlas](https://pawtelstudio.github.io/ten-worlds-within/#explore) · [Project notes](https://github.com/pawtelstudio/ten-worlds-within)
+
+#### Film and animation
 
 | [The Fourth Note](https://pawtelstudio.github.io/the-fourth-note/) | [CueToMove 3D](https://pawtelstudio.github.io/cue-to-move-3d/) |
 | --- | --- |
