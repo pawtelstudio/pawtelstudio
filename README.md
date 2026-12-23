@@ -4,9 +4,11 @@
 
 ## I’m Agnieszka Pawtel
 
-I design AI-assisted creative workflows: animated shorts, Blender agent skills and tools that check video exports and automate review queues. I set the creative direction and define what a result needs to achieve, working with AI on animation, sound and code.
+I studied computer science, but I was always more interested in the person using the software than in writing the code.
 
-I wanted the pause after three notes to be visible even with the sound off. In *The Fourth Note*, a fourth point of light completes the shape. In CueToMove 3D, I measure the moment a hand loses contact with a mug.
+I look for the moment where something feels off: a hand slipping from a mug, a pause nobody notices without sound, an urgent task that isn’t actually ready. Then I decide how it should look and work, build it with AI and keep checking until it does.
+
+I make animated shorts, Blender agent skills and tools that check video exports and automate review queues.
 
 [Read the project case studies](CASE-STUDIES.md) - problem, approach, measured evidence and scope.
 
