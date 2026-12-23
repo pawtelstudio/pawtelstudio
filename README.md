@@ -4,7 +4,7 @@
 
 ## I’m Agnieszka Pawtel
 
-I design AI-assisted creative workflows: animated shorts, Blender agent skills and tools for video quality checks and operational review queues. I set the creative direction and define what a result needs to achieve, working with AI on animation, sound and code.
+I design AI-assisted creative workflows: animated shorts, Blender agent skills and tools that check video exports and automate review queues. I set the creative direction and define what a result needs to achieve, working with AI on animation, sound and code.
 
 I wanted the pause after three notes to be visible even with the sound off. In *The Fourth Note*, a fourth point of light completes the shape. In CueToMove 3D, I measure the moment a hand loses contact with a mug.
 
@@ -39,9 +39,11 @@ Compare a local MP4 or MOV across four platforms, or use the two synthetic expor
 
 ### Catalog Intake Triage
 
-**Operations · Interactive prototype**
+**Automation · Operations**
 
-A design submission review queue shows which packs need attention, what blocks them and who should act next. In the 20 fictional records, four are urgent but only one is ready for human catalog review. [Explore the interactive queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html) · [Try a decision scenario](https://pawtelstudio.github.io/pawtelstudio/catalog.html#practice). Change fictional rights and QA evidence to see the status, team and remaining blockers change while urgency stays fixed. The demo neither accepts uploads nor publishes submissions.
+A design submission review queue shows which packs need attention, what blocks them and who should act next. In the 20 fictional records, four are urgent but only one is ready for human catalog review. When the CSV changes, GitHub Actions runs the tests and rebuilds the queue. A person makes the final decision.
+
+[Explore the interactive queue](https://pawtelstudio.github.io/pawtelstudio/catalog.html) · [Try a decision scenario](https://pawtelstudio.github.io/pawtelstudio/catalog.html#practice) · [Code and workflow](https://github.com/pawtelstudio/catalog-intake-triage)
 
 ### Get in touch
 
