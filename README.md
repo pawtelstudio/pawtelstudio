@@ -4,9 +4,9 @@
 
 ## I’m Agnieszka Pawtel
 
-I studied computer science, but I was always more interested in the person using the software than in writing the code.
+I studied computer science, so I understand how software is built. My strengths are on the other side of the screen: usability, layout, visual design and attention to detail.
 
-I look for the moment where something feels off: a hand slipping from a mug, a pause nobody notices without sound, an urgent task that isn’t actually ready. Then I decide how it should look and work, build it with AI and keep checking until it does.
+I notice when something feels off: a hand slipping from a mug, a pause nobody notices without sound, an urgent task that isn’t actually ready. I decide how it should look and work, build it with AI and keep checking until it does.
 
 I make animated shorts, Blender agent skills and tools that check video exports and automate review queues.
 
