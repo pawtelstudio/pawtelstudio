@@ -6,7 +6,7 @@ Independent portfolio work by **Agnieszka Pawtel**. These are public showcases a
 
 **Problem.** Let someone travel through ten illustrated places by looking closely, without a menu or a visible cut between scenes.
 
-**Approach and contribution.** I led the concept and art direction, chose the transitions and reviewed the result. AI tools assisted with the illustrations; OpenAI Codex assisted with the renderer, spatial viewer, passport and verification. Each picture contains a small, precisely aligned part of the next scene, so zooming into the right detail leads there.
+**Approach and contribution.** I led the concept and art direction, chose the transitions and reviewed the result. AI tools assisted with the illustrations, renderer, spatial viewer, passport and verification. Each picture contains a small, precisely aligned part of the next scene, so zooming into the right detail leads there.
 
 **Evidence.** A browser atlas with ten passport stamps, a guided route and two one-minute films. A stamp is recorded only after a successful forward crossing into the next scene, and repeating a crossing does not add a duplicate. The site needs no account and includes no analytics. These are implementation facts, not measured visitor engagement.
 
@@ -16,7 +16,7 @@ Independent portfolio work by **Agnieszka Pawtel**. These are public showcases a
 
 **Problem.** A short film needs to communicate a call and reply, including the pause, even to someone watching without sound.
 
-**Approach and contribution.** I set the story, creative direction and visual design. Working with OpenAI Codex, I used three glowing points and a gap in the composition; the returning voice completes the pattern. The film and interactive score share the same musical idea.
+**Approach and contribution.** I set the story, creative direction and visual design. Working with AI tools, I used three glowing points and a gap in the composition; the returning voice completes the pattern. The film and interactive score share the same musical idea.
 
 **Evidence.** A 56-second film and a playable score. The renderer samples each voice's amplitude 240 times per second to drive pearl glow and scale. The publishing workflow checks the reconstructed film against its expected SHA-256. These are implementation facts, not measured audience comprehension.
 
@@ -36,7 +36,7 @@ Independent portfolio work by **Agnieszka Pawtel**. These are public showcases a
 
 **Problem.** An export may look fine in a player while failing selected technical requirements or the intended delivery brief.
 
-**Approach and contribution.** I defined the checks, product direction and release boundaries; OpenAI Codex implemented the browser tool, UI, tests and documentation. Run the reader and scoring logic on the device, with no media upload. Compare selected platform rules separately from a custom brief.
+**Approach and contribution.** I defined the checks, product direction and release boundaries; AI tools implemented the browser tool, UI, tests and documentation. Run the reader and scoring logic on the device, with no media upload. Compare selected platform rules separately from a custom brief.
 
 **Evidence.** In the public A/B example, A is 1280 × 720, 3 seconds, 30 fps with audio; B is 640 × 360, 2 seconds, 25 fps without audio. Using the demo brief, A passes and B fails. Metadata review signals are separate. The public release notes describe the validation scope; this does not guarantee upload acceptance, rights clearance or support on every browser.
 
